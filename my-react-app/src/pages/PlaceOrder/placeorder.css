@@ -1,0 +1,102 @@
+.placeorder {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  margin-top: 100px;
+  gap: 50px;
+  margin-right: 300px;
+  margin-left: 60px;
+}
+.placeorder-right {
+  height: 400px;
+}
+.placeorder-left {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 400px;
+}
+.placeorder-left h2 {
+  font-size: 30px;
+  font-weight: 500;
+}
+.placeorder-left p {
+  color: #D4AF37;
+}
+.placeorder-left input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #808080;
+  border-radius: 5px;
+  outline: none;
+  color: #D4AF37;
+  font-size: 16px;
+}
+.placeorder-left button {
+  background-color: #D4AF37;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+.placeorder-left button:hover {
+  background-color: #fff;
+  color: #D4AF37;
+  border: 1px solid #D4AF37;
+}
+.placeorder-right {
+  width: 400px;
+  height: 210px;
+  border: 1px solid #808080;
+  border-radius: 5px;
+}
+.placeorder-right h2 {
+  font-size: 30px;
+  font-weight: 500;
+}
+.placeorder-right p {
+  color: #D4AF37; 
+}
+.placeorder-right button {
+  background-color: #D4AF37;
+  color:black;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+.placeorder-right button:hover {
+  background-color: #fff;
+  color: #D4AF37;
+  border: 1px solid #D4AF37;
+}
+.placeorder-right .placeorder-right-input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #808080;
+  border-radius: 5px;
+  font-size: 16px;
+}
+.placeorder-right-input :active {
+  outline: none;
+  border-color:#D4AF37
+}
+.placeorder-left-input :active {
+  outline: none;
+  border-color: #D4AF37;
+}
+input :active {
+  outline: none;
+  border-color: #D4AF37;
+  border: 1px solid;
+  border-radius: 5px;
+}
+.placeorder-left .multi-field {
+  display: flex;
+  gap: 10px;
+}
+h3 {
+  font-size: 20px;
+  font-weight: 500;
+  margin-bottom: 10px;
+  color: #D4AF37;
+}

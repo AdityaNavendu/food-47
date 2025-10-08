@@ -1,0 +1,121 @@
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0px;
+    
+}
+.navbar .logo{
+    width: 150px;
+    border-radius: 50%;
+    margin-left: 15px;
+}
+.navbar-menu{
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    color: #D4AF37;
+    font-size: 18px;
+}
+.navbar-right{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin-right: 30px;
+}
+.navbar button{
+    background: transparent;
+    font-size: 16px;
+    color: #D4AF37;
+    border: 1px solid #D4AF37;
+    padding: 10px 30px;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.navbar button:hover{
+    background: #D4AF37;
+    color: #D4AF37
+}
+.navbar .active{
+    padding-bottom: 2px;
+    border-bottom: 2px solid #D4AF37;
+}
+.navbar li{
+    cursor: pointer;
+    transition: 0.3s;
+}
+.navbar-search-icon{
+    position: relative; 
+}
+.navbar-search-icon .dot{
+    position:absolute;
+    min-height: 10px;
+    min-width: 10px;
+    border-radius: 5px;
+    background-color: #D4AF37;
+    top: -5px;
+    right: -5px;
+}
+@media screen and (max-width: 1000px) {
+    .navbar-menu{
+        display: none;
+    }
+    .navbar-right{
+        gap: 10px;
+    }
+    .navbar button{
+        padding: 5px 15px;
+        font-size: 14px;
+    }
+    .navbar-search-icon .dot{
+        min-height: 8px;
+        min-width: 8px;
+        top: -3px;
+        right: -3px;
+    }
+    
+}
+.navbar-profile{
+    position: relative;
+}
+.navbar-profile img{
+    width: 40px;
+    height: 40px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+.navbar-profile-dropdown{
+    position: absolute;
+    top: 50px;
+    right: 0;
+    background-color: black;
+    list-style: none;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(132, 85, 5, 0.1);
+    display: none;
+    z-index: 100;
+}
+.navbar-profile-dropdown li{
+    padding: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.navbar-profile-dropdown li:hover{
+    background-color: #D4AF37;
+}
+.navbar-profile:hover .navbar-profile-dropdown{
+    display: block;
+}
+.navbar-profile-dropdown hr{
+    border: 0.5px solid gray;
+    margin: 5px 0px;
+}
+.navbar-profile-dropdown img{
+    width: 20px;
+    height: 20px;
+}
+.navbar-profile-dropdown img:hover{
+    filter: invert(1);
+}

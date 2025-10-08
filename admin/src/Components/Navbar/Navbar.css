@@ -1,0 +1,23 @@
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0px;
+    
+}
+.navbar .logo{
+    width: 150px;
+    border-radius: 50%;
+    margin-left: 15px;
+}
+.profile{
+    width: 50px;
+    border-radius: 50%;
+    margin-right: 15px;
+    cursor: pointer;
+    transition: 0.5s;
+}
+.profile:hover{
+    transform: scale(1.06);
+    border: 3px solid #D4AF37;
+}

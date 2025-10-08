@@ -1,0 +1,51 @@
+.order {
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    background-color: black;
+    color: #D4AF37;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(224, 189, 11, 0.1);
+    margin: 20px;
+    border: 2px solid #D4AF37;
+    transition: transform 0.2s;
+}
+.order:hover {
+    transform: scale(1.02);
+}
+.order h1 {
+    font-size: 24px;
+    margin-bottom: 10px;
+    color: #D4AF37;
+}
+.order p {
+    font-size: 16px;
+    margin: 5px 0;
+    color: #D4AF37;
+}
+.order .status {
+    font-weight: bold;
+    color: #D4AF37;
+}
+.order .items {
+    margin-top: 15px;
+}
+.order .items h2 {
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: #D4AF37;
+}
+.order .items ul {
+    list-style-type: disc;
+    padding-left: 20px;
+}
+.order .items ul li {
+    margin-bottom: 5px;
+    color: #D4AF37;
+}
+.order-item-food {
+
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    border-bottom: 1px solid #D4AF37;
+}

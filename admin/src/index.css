@@ -1,0 +1,25 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+body{
+  background-color: #000;
+  min-height: 100vh;
+
+}
+a{
+  text-decoration: none;
+  color: inherit;
+}
+hr{
+  border: none;
+  height: 1px;
+  background-color: #808080;
+}
+.flex-col{
+  display: flex;
+  flex-direction: column;
+  gap: 21px;
+}

@@ -1,0 +1,80 @@
+.my-order {
+  padding: 20px;
+}   
+.my-order h2 {
+  margin-bottom: 20px;
+}
+.my-order-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.my-order-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+.my-order-item div {
+  display: flex;
+  flex-direction: column;
+}
+.my-order-item p {
+  margin: 5px 0;
+}
+.my-order-item .status {
+  font-weight: bold;
+  text-transform: capitalize;
+}
+.my-order-item .status.pending {
+  color: orange;
+}
+.my-order-item .status.completed {
+  color: green;
+}
+.my-order-item .status.cancelled {
+  color: red;
+}
+.my-order-item button {
+  padding: 8px 12px;
+  background-color: #D4AF37;
+  color: black;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.my-order-item button:hover {
+  background-color: #fff;
+  color: #D4AF37;
+  border: 1px solid #D4AF37;
+}
+.my-order-item .dot {
+  font-size: 20px;
+  vertical-align: middle;
+  margin-right: 8px;
+}
+.my-order-item p {
+  display: flex;
+  align-items: center;
+}
+.my-order-item p:nth-child(2) {
+  font-size: 18px;
+  font-weight: 500;
+}
+.my-order-item p:nth-child(3) {
+  font-size: 16px;
+  color: #555;
+}
+.my-order-item p:nth-child(4) {
+  font-size: 16px;
+  color: #555;
+}
+.my-order-item p:nth-child(5) {
+  font-size: 16px;
+  color: #555;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}

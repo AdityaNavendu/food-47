@@ -1,0 +1,114 @@
+body{
+    color: #D4AF37;
+}
+.add{
+    flex: 0.8;
+    background-color: black;
+    margin-top: 20px;
+    margin-left: 20px;
+    border-radius: 5px;
+    padding: 20px;
+}
+.add form {
+    gap: 20px;
+}
+.add-image-upload{
+    border: 2px dashed #D4AF37;
+    width: 250px;
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    cursor: pointer;
+    color: #D4AF37;
+    font-size: 14px;
+}
+.add-image-upload svg{
+    width: 50px;
+    height: 50px;
+}
+.add-image-upload img {
+    max-width: 100%;
+    max-height: 120px;
+    object-fit: contain;
+    display: block;
+}
+.add-product-name, .add-product-description{
+    width: 300px;
+    padding: 10px;
+    border: 1px solid #D4AF37;
+    border-radius: 5px;
+    background-color: black;
+    color: #D4AF37;
+}
+.add-product-name input{
+    background-color: black;
+    border: none;
+    outline: none;
+    color: #D4AF37;
+    font-size: 16px;
+    width: 100%;
+}
+.add-product-description textarea{
+    background-color: black;
+    border: none;
+    outline: none;
+    color: #D4AF37;
+    font-size: 16px;
+    width: 100%;
+    resize: none;
+}
+.add-product-price{
+    width: 150px;
+    padding: 10px;
+    border: 1px solid #D4AF37;
+    border-radius: 5px;
+    background-color: black;
+    color: #D4AF37;
+}
+.add-price input{
+    background-color: black;
+    border: 1px solid #D4AF37;
+    outline: none;
+    color: #D4AF37;
+    font-size: 16px;
+    width: 100%;
+}
+.add-category{
+    width: 150px;
+    padding: 10px;
+    border: 1px solid #D4AF37;
+    border-radius: 5px;
+    background-color: black;
+    color: #D4AF37;
+}
+.add-category select{
+    background-color: black;
+    border: none;
+    outline: none;
+    color: #D4AF37;
+    font-size: 16px;
+    width: 100%;
+}
+.add-product-btn{
+    padding: 10px 20px;
+    background-color: #D4AF37;
+    color: black;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+}
+.add-product-btn:hover{
+    background-color: black;
+    color: #D4AF37;
+}
+.add-image-size {
+    font-size: 12px;
+    margin-top: 8px;
+    color: #D4AF37;
+    opacity: 0.8;
+}

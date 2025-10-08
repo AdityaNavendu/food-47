@@ -1,0 +1,105 @@
+.list h1 {
+  color: #D4AF37;
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.list-table {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.list-table-format {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 15px;
+  background-color: rgba(212, 175, 55, 0.1);
+  border-radius: 5px;
+  border: 1px solid #D4AF37;
+}
+
+.title {
+  background-color: #D4AF37;
+  color: black;
+  font-weight: bold;
+  padding: 15px;
+  border-radius: 5px;
+  margin-bottom: 10px;
+}
+
+.list-table-format img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 5px;
+  border: 1px solid #D4AF37;
+}
+
+.list-table-format p {
+  flex: 1;
+  color: #D4AF37;
+  font-size: 16px;
+  text-align: left;
+}
+
+.list-table-format button {
+  padding: 10px 20px;
+  background-color: #D4AF37;
+  color: black;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background-color 0.3s;
+}
+
+.list-table-format button:hover {
+  background-color: black;
+  color: #D4AF37;
+  border: 1px solid #D4AF37;
+}
+
+.list-table-format button:active {
+  background-color: #D4AF37;
+  color: black;
+}
+
+.list-table-format button i {
+  margin-right: 5px;
+}
+@media (max-width: 600px) {
+  .list-table-format {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .list-table-format img {
+    width: 100%;
+    height: auto;
+  }
+
+  .list-table-format p {
+    text-align: center;
+    margin-top: 10px;
+  }
+
+  .list-table-format button {
+    width: 100%;
+    text-align: center;
+    margin-top: 10px;
+  }
+}
+.list-table-format button:disabled {
+  background-color: grey;
+  cursor: not-allowed;
+  color: white;
+}
+.list-table-format button:disabled:hover {
+  background-color: grey;
+  color: white;
+  border: none;
+}
